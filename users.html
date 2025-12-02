@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Usuários</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="users.html">Usuários</a>
+    <a href="products.html">Produtos</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Usuários</h2>
+
+  <form id="formUser">
+    <label for="firstName">Nome</label>
+    <input id="firstName" placeholder="Nome">
+
+    <label for="lastName">Sobrenome</label>
+    <input id="lastName" placeholder="Sobrenome">
+
+    <label for="email">Email</label>
+    <input id="email" placeholder="Email">
+
+    <label for="age">Idade</label>
+    <input type="number" id="age" placeholder="Idade">
+
+    <label for="image">Foto (URL)</label>
+    <input id="image" placeholder="Foto (URL)">
+
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <div id="lista" class="list"></div>
+</div>
+
+<script src="users.js"></script>
+</body>
+</html>

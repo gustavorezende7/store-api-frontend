@@ -1,0 +1,221 @@
+/* ======= RESET ======= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f7ff, #f5e9ff);
+    padding-top: 90px;
+    transition: background 0.3s ease-in-out;
+}
+
+/* ======= HEADER ======= */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #4a00e0;
+    background: linear-gradient(90deg, #4a00e0, #8e2de2);
+    padding: 18px 0;
+    z-index: 50;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+header a::after {
+    content: "";
+    width: 0%;
+    height: 3px;
+    background: #00eaff;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+header a:hover::after {
+    width: 100%;
+}
+
+header a:hover {
+    color: #c8f5ff;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    margin-top: 20px;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* ===== TITULOS ===== */
+h1 {
+    margin-bottom: 25px;
+    color: #3a006e;
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* ===== LISTAS ===== */
+.list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: rgba(255,255,255,0.9);
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.35s ease;
+    backdrop-filter: blur(5px);
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ===== IMAGENS ===== */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 170px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+/* ===== INFO ===== */
+.card h3 {
+    margin-top: 12px;
+    color: #4a0078;
+    font-size: 20px;
+}
+
+.card p {
+    margin-top: 5px;
+    font-size: 15px;
+    color: #555;
+}
+
+/* ===== BOTAO REMOVER ===== */
+.remove-btn {
+    margin-top: 12px;
+    background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+    color: #fff;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.25s;
+    letter-spacing: 1px;
+}
+
+.remove-btn:hover {
+    background: #cc0000;
+    transform: scale(1.03);
+}
+
+/* ===== FORMULARIOS ===== */
+form {
+    background: rgba(255,255,255,0.9);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    margin-bottom: 35px;
+}
+
+form label {
+    font-weight: bold;
+    color: #4a0078;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 2px solid #bb9dff;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+form input:focus {
+    border-color: #7b52ff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(123,82,255,0.3);
+}
+
+form button {
+    background: linear-gradient(90deg, #0078ff, #00c3ff);
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: 0.25s;
+    letter-spacing: 1px;
+}
+
+form button:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+/* ===== INDEX BANNER ===== */
+.banner {
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.banner h1 {
+    font-size: 36px;
+    background-clip: text;
+    -webkit-background-clip: text; /* compatibilidade */
+    color: transparent;
+
+}
+
+.banner p {
+    margin-top: 15px;
+    color: #444;
+    font-size: 18px;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="users.html">Usuários</a>
+    <a href="products.html">Produtos</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Produtos</h2>
+
+  <form id="formProd">
+    <label for="title">Título</label>
+    <input id="title" placeholder="Título">
+
+    <label for="description">Descrição</label>
+    <input id="description" placeholder="Descrição">
+
+    <label for="price">Preço</label>
+    <input id="price" type="number" placeholder="Preço">
+
+    <label for="brand">Marca</label>
+    <input id="brand" placeholder="Marca">
+
+    <label for="category">Categoria</label>
+    <input id="category" placeholder="Categoria">
+
+    <label for="thumbnail">Foto (URL)</label>
+    <input id="thumbnail" placeholder="Foto (URL)">
+
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <div id="lista" class="list"></div>
+</div>
+
+<script src="products.js"></script>
+</body>
+</html>
